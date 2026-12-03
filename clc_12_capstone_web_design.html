@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CLC 12 Capstone - Web Design</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f3f4f6;
+      color: #222222;
+      line-height: 1.5;
+    }
+    header {
+      background-color: #1e3a8a;
+      color: white;
+      padding: 18px 20px;
+    }
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+    .header-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 22px;
+    }
+    nav a {
+      color: #dbeafe;
+      text-decoration: none;
+      margin-left: 14px;
+      font-size: 14px;
+    }
+    nav a:hover {
+      text-decoration: underline;
+      color: white;
+    }
+    main {
+      padding: 24px 0 40px 0;
+    }
+    .box {
+      background-color: #ffffff;
+      border: 1px solid #d1d5db;
+      border-radius: 6px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      margin-top: 0;
+      font-size: 19px;
+      color: #1e3a8a;
+      border-bottom: 1px solid #e5e7eb;
+      padding-bottom: 6px;
+    }
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+    .step-card {
+      background-color: #f9fafb;
+      border: 1px solid #d1d5db;
+      padding: 12px;
+      border-radius: 4px;
+    }
+    .step-card h3 {
+      margin: 0 0 6px 0;
+      font-size: 15px;
+    }
+    .step-card p {
+      margin: 0;
+      font-size: 13px;
+      color: #444444;
+    }
+    .tab-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .tab-btn {
+      padding: 8px 12px;
+      border: 1px solid #9ca3af;
+      background-color: #e5e7eb;
+      color: #111827;
+      cursor: pointer;
+      border-radius: 4px;
+      font-size: 13px;
+      font-weight: bold;
+    }
+    .tab-btn.active {
+      background-color: #1e3a8a;
+      color: white;
+      border-color: #1e3a8a;
+    }
+    .concept-output {
+      background-color: #f8fafc;
+      border-left: 4px solid #1e3a8a;
+      padding: 14px;
+      font-size: 14px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 14px;
+    }
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background-color: #e2e8f0;
+    }
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: #6b7280;
+      padding: 16px;
+      border-top: 1px solid #d1d5db;
+      background-color: #ffffff;
+    }
+    @media (max-width: 600px) {
+      nav a {
+        margin-left: 0;
+        margin-right: 12px;
+      }
+      table, thead, tbody, th, td, tr {
+        display: block;
+      }
+      th {
+        display: none;
+      }
+      td {
+        border: none;
+        border-bottom: 1px solid #e5e7eb;
+      }
+      tr {
+        border: 1px solid #cbd5e1;
+        margin-bottom: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-row">
+      <h1>CLC 12 Capstone: Web Design</h1>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#steps">Steps</a>
+        <a href="#concepts">Concepts</a>
+        <a href="#fixes">Problems Fixed</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="box">
+      <h2>About My Project</h2>
+      <p>
+        For my CLC 12 Capstone, i wanted to learn how websites are actually planned and built from scratch since I am interested in Computer Science. I started with a rough wireframe, tested layouts in Google Sites, and then put together this webpage using HTML and CSS.
+      </p>
+      <p style="margin-bottom: 0;">
+        My uncle helped me out as my mentor whenever i got stuck on layout bugs or technical stuff.
+      </p>
+    </section>
+
+    <section id="steps" class="box">
+      <h2>How I Built It</h2>
+      <div class="steps-grid">
+        <div class="step-card">
+          <h3>1. Proposal</h3>
+          <p>Picked website design and asked my uncle to be my mentor for tech help.</p>
+        </div>
+        <div class="step-card">
+          <h3>2. Wireframe</h3>
+          <p>Drew simple boxes on paper first to figure out where the menu and text should go.</p>
+        </div>
+        <div class="step-card">
+          <h3>3. Building</h3>
+          <p>Made a draft in Google Sites for my midterm presentation, then coded this page.</p>
+        </div>
+        <div class="step-card">
+          <h3>4. Testing</h3>
+          <p>Checked it on my phone and laptop to fix spacing and make sure buttons work.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="concepts" class="box">
+      <h2>What I Learned (Click a Topic)</h2>
+      <div class="tab-buttons">
+        <button type="button" class="tab-btn active" data-topic="uiux">UI vs UX</button>
+        <button type="button" class="tab-btn" data-topic="wireframe">Wireframing</button>
+        <button type="button" class="tab-btn" data-topic="responsive">Mobile Layout</button>
+        <button type="button" class="tab-btn" data-topic="contrast">Contrast</button>
+      </div>
+      <div id="conceptBox" class="concept-output">
+        <!-- Updated by JS -->
+      </div>
+    </section>
+
+    <section id="fixes" class="box">
+      <h2>Problems I Ran Into &amp; Fixed</h2>
+      <p style="margin-top: 0; font-size: 14px; color: #444;">
+        Here are a few things that broke while I was making this and how my mentor helped me fix them:
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>What Broke</th>
+            <th>Why It Happened</th>
+            <th>How I Fixed It</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Text went off the screen on mobile</strong></td>
+            <td>I used fixed pixel widths like 900px so it couldnt shrink on a phone.</td>
+            <td>Changed it to max-width and percentages so it fits smaller screens.</td>
+          </tr>
+          <tr>
+            <td><strong>Top menu looked messy</strong></td>
+            <td>I had too many links in the header and they wrapped onto two lines.</td>
+            <td>Cut the menu down to just 4 main links.</td>
+          </tr>
+          <tr>
+            <td><strong>Hard to tell what was clickable</strong></td>
+            <td>My buttons looked the same color as the normal text boxes.</td>
+            <td>Made the active button dark blue with white text so it stands out.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    CLC 12 Capstone Project - Computer Science &amp; Web Design (v1.0)
+  </footer>
+
+  <script>
+    const topics = {
+      uiux: {
+        title: "UI vs. UX",
+        text: "UI is how the website looks (colors, fonts, buttons). UX is how easy it is for someone to actually use it without getting confused. You need both or people will just leave the page."
+      },
+      wireframe: {
+        title: "Wireframing",
+        text: "A wireframe is basically a rough sketch of the page using empty boxes before you add colors or pictures. It saves alot of time because you can move sections around easily before coding."
+      },
+      responsive: {
+        title: "Mobile Layout (Responsive Design)",
+        text: "Responsive design means the page automatically stacks into one column when you open it on a phone, instead of making you zoom in and scroll sideways."
+      },
+      contrast: {
+        title: "Color Contrast",
+        text: "Dark text on a light background (or light on dark) makes things way easier to read. When colors are too close together, it hurts your eyes to read."
+      }
+    };
+
+    const conceptBox = document.getElementById("conceptBox");
+    const buttons = document.querySelectorAll(".tab-btn");
+
+    function showTopic(key) {
+      const item = topics[key];
+      conceptBox.innerHTML = "<strong>" + item.title + ":</strong> " + item.text;
+      buttons.forEach((btn) => {
+        if (btn.dataset.topic === key) {
+          btn.classList.add("active");
+        } else {
+          btn.classList.remove("active");
+        }
+      });
+    }
+
+    buttons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        showTopic(btn.dataset.topic);
+      });
+    });
+
+    showTopic("uiux");
+  </script>
+</body>
+</html>
